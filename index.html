@@ -16,16 +16,16 @@
     <body>
         <div class="container">
             <img src="assets/clouds.png" class="clouds" />
-            <img src="assets/pipe.png" class="pipe pipe-animation" />
+            <img src="assets/pipe.png" class="pipe" />
             <img src="assets/mario.gif" class="mario" />
             <span class="score">0000</span>
         </div>
         <div class="modal">
             <div class="data-modal">
-                <h2>GAME OVER</h2>
+                <h2 class="title-modal">GAME OVER</h2>
                 <span class="score-finish">SCORE: 0000</span>
                 <button class="restart-btn" onclick="restartGame()">
-                    <i class="bi bi-arrow-clockwise"></i>
+                    <i id="icon" class="bi bi-play-fill"></i>
                 </button>
             </div>
         </div>
