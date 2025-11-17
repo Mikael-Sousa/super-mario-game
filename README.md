@@ -17,8 +17,16 @@ Desvie do cano, marque pontos e tente sobreviver o máximo possível.
 Abra o arquivo `index.html` em qualquer navegador.
 
 ## Estrutura
+```tree
 super-mario-game/
 ├── assets/
 ├── styles/
 ├── scripts/
 └── index.html
+
+super-mario-game/
+├── assets/
+├── styles/
+├── scripts/
+└── index.html
+
