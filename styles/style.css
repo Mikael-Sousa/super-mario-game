@@ -1,0 +1,172 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #fff;
+}
+
+.container{
+  display: flex;
+  position: relative;
+  width: 80%;
+  height: 500px;
+  border: 2px solid #222;
+  border-bottom: 10px solid #1d9c1f;
+  overflow: hidden;
+  background: linear-gradient(#2e90db, #bbddf5);
+}
+
+.pipe{
+  position: absolute;
+  width: 60px;
+  bottom: 0;
+  right: -80px;
+}
+
+.pipe-animation{
+  animation: pipe-animation 1s infinite linear;
+}
+
+.mario{
+  position: absolute;
+  width: 120px;
+  bottom: 0;
+  left: 0;
+}
+
+.mario-jump{
+  animation: jump-animation 500ms ease-out;
+}
+
+.clouds{
+  width: 400px;
+  position: absolute;
+  top: 15px;
+  animation: clouds-animation 20s linear infinite;
+}
+
+@keyframes pipe-animation{
+  0%{
+    right: -100px;
+  }
+  100%{
+    right: 100%;
+  }
+}
+
+@keyframes jump-animation{
+  0%{
+    bottom: 0;
+  }
+  40%{
+    bottom: 110px;
+  }
+  50%{
+    bottom: 140px;
+  }
+  50%{
+    bottom: 110px;
+  }
+  100%{
+    bottom: 0;
+  }
+}
+
+@keyframes clouds-animation{
+  0%{
+    right: -500px;
+  }
+  100%{
+    right: 100%;
+  }
+}
+
+.score{
+  font-family: 'Press Start 2P', monospace;
+  font-size: 24px;
+  text-shadow: 2px 2px 0 #000;
+  top: 20px;
+  position: absolute;
+  color: darkgrey;
+  right: 2%;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 1000;
+  display: none;
+}
+
+.data-modal {
+  display: flex;
+  flex-direction: column;
+  justify-content:space-around;
+  align-items: center;
+  font-size: 8px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  border-radius: 10px;
+  gap: 18px;
+  background: #fff;
+  border: 4px solid #222;
+  padding: 25px 40px;
+  text-align: center;
+  font-family: 'Press Start 2P', cursive;
+  color: #fff;
+  animation: popup 0.3s ease;
+}
+
+.data-modal h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color:#cd1a1a;
+  text-shadow: 2px 2px #000;
+}
+
+.score-finish {
+  display: block;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 16px;
+}
+
+.restart-btn {
+  background: #ff4747;
+  border: 2px solid #222;
+  padding: 15px 22px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #222;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.restart-btn i {
+  font-size: 26px;
+}
+
+.restart-btn:hover {
+  background: #ff1c1c;
+  transform: translateY(-3px);
+}
