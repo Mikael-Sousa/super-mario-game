@@ -24,9 +24,3 @@ super-mario-game/
 ├── scripts/
 └── index.html
 
-super-mario-game/
-├── assets/
-├── styles/
-├── scripts/
-└── index.html
-
